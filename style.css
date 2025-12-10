@@ -1,0 +1,43 @@
+h1 {
+    font-size: 40px; color: #ffffff;
+}
+
+header {
+    text-align: center;
+    background: #4a90e2;
+    padding: 20px;
+    color: #ffffff;
+}
+
+.container {
+    width: 600px;
+    margin: 20px auto;
+    background: #333;
+    background-color: aqua;
+    border-radius: 00;
+}
+
+.container red {
+    background: #0b4382;
+
+}
+
+.post {
+    background: #ffffff;
+    padding: 15px;
+    font-size: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 0px rgba(0,0,0,0);
+}
+
+.post h2 {
+    margin-bottom: 10px;
+    font-size: 25px;
+    color: #333;
+}
+
+body {
+    background: #926969;
+    font-family: Arial, sans-serif;
+}
